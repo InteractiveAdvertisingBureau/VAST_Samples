@@ -3,12 +3,17 @@
     <InLine>
       <AdSystem>2.0</AdSystem>
       <AdTitle>5773100</AdTitle>
+      <Impression id="blah">
+      <![CDATA[
+      http://b.scorecardresearch.com/b?C1=1&C2=6000003&C3=0000000200500000197000000&C4=us&C7=http://www.scanscout.com&C8=scanscout.com&C9=http://www.scanscout.com&C10=xn&rn=-103217130
+      ]]>
+      </Impression>
       <Creatives>
         <Creative>
           <Linear>
             <Duration>00:00:01</Duration>
             <MediaFiles>
-              <MediaFile height="270" width="370" type="application/x-shockwave-flash">
+              <MediaFile height="270" width="370" type="application/x-shockwave-flash" delivery="progressive">
               <![CDATA[
               http://static.scanscout.com/ads/vpaidad3.swf?adData=http%3A//app.scanscout.com/ssframework/adStreamJSController.xml%3Fa%3Dgetadscheduleforcontent%26PI%3D567%26scheduleVersion%3Dnull%26HI%3D567|preroll|7496075541100999745%26AI%3D0
               ]]>
